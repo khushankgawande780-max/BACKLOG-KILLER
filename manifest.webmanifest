@@ -1,0 +1,9 @@
+{
+  "name": "JEE 2028 Study HQ",
+  "short_name": "JEE Study HQ",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#172554",
+  "description": "JEE chapter and practice tracker"
+}
